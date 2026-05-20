@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.cartao-produto{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    border: 2px solid rgb(122, 54, 204);
+    padding: 20px;
+    width: 300px;
+    border-radius: 20px;
+    margin: auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.imagem-produto{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}

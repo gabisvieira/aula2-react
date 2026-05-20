@@ -1,0 +1,39 @@
+
+.titulo-principal{
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 36px;
+  color: rgb(155, 63, 220);
+  background-color: rgba(0, 0, 0, 0.889);
+  padding: 20px;
+  text-align: center;
+}
+
+.container{
+    flex-direction: column;
+    display: flex;
+    gap: 20px;
+}
+
+.subtitulo{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 25px;
+    text-align: center;
+}
+
+.paragrafo{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    text-indent: 30px;
+    text-align: center;
+}
+
+.imagem-titulo{
+    width: 100px;
+    border-radius: 8px;
+    display: block;
+    margin: auto;
+}
+
+.imagem-titulo:hover{
+    width: 107px;
+}

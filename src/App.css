@@ -1,0 +1,16 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+hr{
+    margin: 10px;
+    background-color: rgb(123, 70, 229);
+    width: 100%;
+    height: 5px;
+}
+
+h2{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: rgb(64, 64, 64);
+}
